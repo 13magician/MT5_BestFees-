@@ -1,0 +1,24 @@
+{
+  "symbols": [
+    "XAUUSD", 
+    "EURGBP", 
+    "USDSGD", 
+    "EURUSD", 
+    "AUDCAD", 
+    "GBPUSD"
+  ],
+  "brokers": {
+    "StarTrader": {
+      "name": "星途 (StarTrader)",
+      "path": "C:\\Program Files\\STARTRADER Financial MetaTrader 5\\terminal64.exe",
+      "suffix": "+",
+      "commission": 14.0
+    },
+    "Exness": {
+      "name": "Exness (Raw)",
+      "path": "C:\\Program Files\\MetaTrader 5 EXNESS\\terminal64.exe",
+      "suffix": "",
+      "commission": 7.0
+    }
+  }
+}
